@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Strength in My Steps | Elloise Jannele B. Lepon</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:wght@400;500&family=Playfair+Display+SC:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-light: #f8f1e4;
+      --bg-dark: #d7bfa6;
+      --text-dark: #5c4033;
+      --accent: #8b5e3c;
+      --btn-hover: #a67855;
+      --font-title: 'Cinzel Decorative', serif;
+      --font-body: 'Cormorant Garamond', serif;
+      --font-name: 'Playfair Display SC', serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: linear-gradient(180deg, var(--bg-light), var(--bg-dark));
+      color: var(--text-dark);
+      font-family: var(--font-body);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    header {
+      margin-bottom: 20px;
+      animation: fadeIn 2s ease-in;
+    }
+
+    h1 {
+      font-family: var(--font-title);
+      font-size: 3.5rem;
+      letter-spacing: 1px;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.15);
+      color: var(--accent);
+    }
+
+    h2 {
+      font-family: var(--font-name);
+      font-size: 1.6rem;
+      margin-top: 8px;
+      color: #3e2b1f;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    p {
+      font-size: 1.3rem;
+      margin-top: 15px;
+      max-width: 700px;
+      line-height: 1.6;
+      animation: fadeIn 3s ease-in;
+    }
+
+    .btn-group {
+      margin-top: 40px;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      animation: fadeInUp 3s ease-in;
+    }
+
+    a.button {
+      display: inline-block;
+      text-decoration: none;
+      font-family: var(--font-body);
+      background: var(--accent);
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+      transition: all 0.3s ease;
+    }
+
+    a.button:hover {
+      background: var(--btn-hover);
+      transform: translateY(-4px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 0.9rem;
+      color: #7a5b48;
+      font-style: italic;
+      animation: fadeIn 4s ease-in;
+    }
+
+    /* Decorative accents */
+    .decoration {
+      position: absolute;
+      width: 160px;
+      height: 160px;
+      border: 2px solid rgba(139, 94, 60, 0.15);
+      border-radius: 50%;
+      top: 10%;
+      left: 10%;
+      transform: rotate(15deg);
+      animation: float 8s ease-in-out infinite;
+    }
+
+    .decoration::after {
+      content: '';
+      position: absolute;
+      width: 100px;
+      height: 100px;
+      border: 1px solid rgba(139, 94, 60, 0.25);
+      border-radius: 50%;
+      top: 30px;
+      left: 30px;
+    }
+
+    .decoration2 {
+      position: absolute;
+      bottom: 10%;
+      right: 12%;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: rgba(139, 94, 60, 0.08);
+      filter: blur(20px);
+      animation: float 10s ease-in-out infinite alternate;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); opacity: 0.8; }
+      50% { transform: translateY(-15px); opacity: 1; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="decoration"></div>
+  <div class="decoration2"></div>
+
+  <header>
+    <h1>The Strength in My Steps</h1>
+    <h2>Elloise Jannele B. Lepon</h2>
+    <p>Every step I take carries a story — of pain, love, and quiet courage.  
+       This is where I learn to rise, one gentle step at a time.</p>
+  </header>
+
+  <div class="btn-group">
+    <a href="index.html" class="button">Home</a>
+    <a href="about.html" class="button">About Me</a>
+    <a href="autobiography.html" class="button">My Story</a>
+    <a href="gallery.html" class="button">Gallery</a>
+    <a href="contact.html" class="button">Contact</a>
+  </div>
+
+  <footer>
+    © <span id="year"></span> The Strength in My Steps | Elloise Jannele B. Lepon
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

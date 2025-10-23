@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me | The Strength in My Steps</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@600&family=Josefin+Sans:wght@600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-light: #f8f1e4;
+      --bg-dark: #d7bfa6;
+      --text-dark: #4b2e18;
+      --accent: #8b5e3c;
+      --accent-light: #a67855;
+      --cream: #fffaf4;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: linear-gradient(180deg, var(--bg-light), var(--bg-dark));
+      color: var(--text-dark);
+      font-family: 'Josefin Sans', sans-serif;
+      padding: 50px 20px;
+      text-align: center;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    header {
+      margin-bottom: 40px;
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      font-family: 'Cormorant Upright', serif;
+      font-weight: 600;
+      font-size: 3rem;
+      letter-spacing: 1.5px;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .divider {
+      width: 70px;
+      height: 3px;
+      background: var(--accent);
+      margin: 10px auto 25px auto;
+      border-radius: 2px;
+    }
+
+    .content {
+      background: var(--cream);
+      border-radius: 18px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 45px 35px;
+      animation: fadeInUp 2s ease;
+      position: relative;
+    }
+
+    .content::before, .content::after {
+      content: '';
+      position: absolute;
+      width: 90px;
+      height: 90px;
+      border: 1px solid rgba(139, 94, 60, 0.2);
+      border-radius: 50%;
+      z-index: 0;
+      animation: float 8s ease-in-out infinite;
+    }
+
+    .content::before {
+      top: -30px;
+      left: -30px;
+    }
+
+    .content::after {
+      bottom: -30px;
+      right: -30px;
+      animation-delay: 4s;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      color: var(--text-dark);
+      z-index: 1;
+      position: relative;
+      font-family: 'Josefin Sans', sans-serif;
+      line-height: 1.7;
+    }
+
+    .quote {
+      font-family: 'Cormorant Upright', serif;
+      font-style: italic;
+      color: var(--accent-light);
+      margin: 25px auto;
+      font-size: 1.3rem;
+      max-width: 600px;
+      border-left: 3px solid var(--accent);
+      padding-left: 15px;
+    }
+
+    .btn-back {
+      display: inline-block;
+      margin-top: 35px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-family: 'Josefin Sans', sans-serif;
+      letter-spacing: 0.5px;
+      transition: all 0.3s ease;
+      font-weight: 600;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+
+    .btn-back:hover {
+      background: var(--accent-light);
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #7a5b48;
+      font-style: italic;
+      animation: fadeIn 3s ease;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); opacity: 0.8; }
+      50% { transform: translateY(-12px); opacity: 1; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>About Me</h1>
+    <div class="divider"></div>
+  </header>
+
+  <div class="content">
+    <p>My story begins in a small, quiet home — one filled with simple comforts and deep lessons.  
+    I’ve learned that strength doesn’t always shout; sometimes, it’s the calm persistence of walking forward when your heart feels heavy.</p>
+
+    <p>Life hasn’t always been kind, but I’ve found beauty in the moments between the pain.  
+    I’ve discovered that even through heartbreak, loss, and doubt, there’s a soft light waiting to be seen — if you dare to look up.</p>
+
+    <div class="quote">"I walk not to escape the past, but to honor every step that carried me here."</div>
+
+    <p>Through my journey, I’ve learned to embrace imperfection — the cracks that shaped me, the silence that taught me,  
+    and the courage that still grows quietly inside me. My story isn’t about perfection. It’s about progress, peace, and persistence.</p>
+
+    <a href="index.html" class="btn-back">← Back to Home</a>
+  </div>
+
+  <footer>
+    © <span id="year"></span> The Strength in My Steps
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
